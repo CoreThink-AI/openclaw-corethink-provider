@@ -14,13 +14,6 @@ Use [CoreThink Inference](https://inference.corethink.ai) models in OpenClaw wit
 
 You can also set `CORETHINK_API_KEY` where the OpenClaw Gateway runs.
 
-**Not on ClawHub or npm yet.** Until it is, install from a copy of this repository instead:
-
-```bash
-npm pack
-openclaw plugins install npm-pack:./corethink-openclaw-provider-0.1.0.tgz --force --accept-capabilities
-```
-
 ## Models
 
 The default is `corethink/anthropic/claude-sonnet-5.6`. To list the rest or change it:
