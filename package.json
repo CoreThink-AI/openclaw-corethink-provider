@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "description": "CoreThink Inference provider plugin for OpenClaw.",
   "author": "Jay Vaghasiya",
+  "license": "MIT",
   "type": "module",
   "repository": {
     "type": "git",
