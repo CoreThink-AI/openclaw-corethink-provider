@@ -1,0 +1,40 @@
+{
+  "name": "@corethink/openclaw-provider",
+  "version": "0.1.0",
+  "description": "CoreThink Inference provider plugin for OpenClaw.",
+  "author": "Jay Vaghasiya",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CoreThink-AI/openclaw-corethink-provider.git"
+  },
+  "files": [
+    "index.js",
+    "openclaw.plugin.json"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.12.22"
+  },
+  "devDependencies": {
+    "openclaw": "2026.12.22"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ],
+    "install": {
+      "npmSpec": "@corethink/openclaw-provider",
+      "defaultChoice": "npm",
+      "minHostVersion": ">=2026.12.22"
+    },
+    "compat": {
+      "pluginApi": ">=2026.12.22"
+    },
+    "build": {
+      "openclawVersion": "2026.12.22"
+    }
+  }
+}
